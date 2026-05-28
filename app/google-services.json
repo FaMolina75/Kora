@@ -1,0 +1,105 @@
+  {
+    "project_info": {
+      "project_number": "1018259130360",
+      "project_id": "appmovil-630e0",
+      "storage_bucket": "appmovil-630e0.firebasestorage.app"
+    },
+    "client": [
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:1018259130360:android:a58eb9876a4794cf80b80d",
+          "android_client_info": {
+            "package_name": "com.example.adventure"
+          }
+        },
+        "oauth_client": [],
+        "api_key": [
+          {
+            "current_key": "AIzaSyC9CzC6Su9wxxhSakm9WoAY7FWdAGL7J7w"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": []
+          }
+        }
+      },
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:1018259130360:android:0963170e8d49d46280b80d",
+          "android_client_info": {
+            "package_name": "com.example.dm_t3_evaluacinprctica"
+          }
+        },
+        "oauth_client": [],
+        "api_key": [
+          {
+            "current_key": "AIzaSyC9CzC6Su9wxxhSakm9WoAY7FWdAGL7J7w"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": []
+          }
+        }
+      },
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:1018259130360:android:93f00cbee413084480b80d",
+          "android_client_info": {
+            "package_name": "com.example.firebasealmacenamiento"
+          }
+        },
+        "oauth_client": [],
+        "api_key": [
+          {
+            "current_key": "AIzaSyC9CzC6Su9wxxhSakm9WoAY7FWdAGL7J7w"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": []
+          }
+        }
+      },
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:1018259130360:android:d44bea4c687890a380b80d",
+          "android_client_info": {
+            "package_name": "com.example.recordatorios"
+          }
+        },
+        "oauth_client": [],
+        "api_key": [
+          {
+            "current_key": "AIzaSyC9CzC6Su9wxxhSakm9WoAY7FWdAGL7J7w"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": []
+          }
+        }
+      },
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:1018259130360:android:598572b29bc2adeb80b80d",
+          "android_client_info": {
+            "package_name": "com.kora.app"
+          }
+        },
+        "oauth_client": [],
+        "api_key": [
+          {
+            "current_key": "AIzaSyC9CzC6Su9wxxhSakm9WoAY7FWdAGL7J7w"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": []
+          }
+        }
+      }
+    ],
+    "configuration_version": "1"
+  }

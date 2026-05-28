@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // REGLA MAESTRA KORA: Permite lectura y escritura a cualquier usuario autenticado.
+    // Esto asegura que el maestro pueda calificar y enviar recordatorios sin bloqueos.
+    match /{document=**} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}
